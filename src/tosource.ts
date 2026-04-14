@@ -107,6 +107,6 @@ const KEYWORD_REGEXP =
 
 function legalKey(key: string) {
   return (
-    /^([a-z_$][0-9a-z_$]*|[0-9]+)$/gi.test(key) && !KEYWORD_REGEXP.test(key)
+    /^([a-z_$][0-9a-z_$]*|0|[1-9][0-9]*)$/gi.test(key) && !KEYWORD_REGEXP.test(key)
   );
 }
